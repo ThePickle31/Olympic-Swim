@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "12c03fea-a62b-5c9a-9267-02f38b97dace",
+  "name": "Pool",
+  "symbol": "bg_pool",
+  "tileColors": "",
+  "filename": "pool.png",
+  "width": 100,
+  "height": 18,
+  "imageWidth": 800,
+  "imageHeight": 144,
+  "autoColor": true
+}

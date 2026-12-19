@@ -1,0 +1,361 @@
+{
+  "_resourceType": "variables",
+  "variables": [
+    {
+      "id": "1",
+      "name": "BEST",
+      "symbol": "var_best"
+    },
+    {
+      "id": "2",
+      "name": "TIME",
+      "symbol": "var_time"
+    },
+    {
+      "id": "3",
+      "name": "PLACE",
+      "symbol": "var_place"
+    },
+    {
+      "id": "4",
+      "name": "PL_AKI",
+      "symbol": "var_pl_aki"
+    },
+    {
+      "id": "5",
+      "name": "PL_LEO",
+      "symbol": "var_pl_leo"
+    },
+    {
+      "id": "6",
+      "name": "PL_ZOE",
+      "symbol": "var_pl_zoe"
+    },
+    {
+      "id": "10",
+      "name": "RSTATE",
+      "symbol": "var_rstate"
+    },
+    {
+      "id": "11",
+      "name": "TICK",
+      "symbol": "var_tick"
+    },
+    {
+      "id": "12",
+      "name": "CTRL_THREAD",
+      "symbol": "var_ctrl_thread"
+    },
+    {
+      "id": "13",
+      "name": "FALSE_START",
+      "symbol": "var_false_start"
+    },
+    {
+      "id": "14",
+      "name": "FEEDBACK",
+      "symbol": "var_feedback"
+    },
+    {
+      "id": "15",
+      "name": "FEEDBACK_TIMER",
+      "symbol": "var_feedback_timer"
+    },
+    {
+      "id": "16",
+      "name": "STAMINA",
+      "symbol": "var_stamina"
+    },
+    {
+      "id": "17",
+      "name": "LAST_BUTTON",
+      "symbol": "var_last_button"
+    },
+    {
+      "id": "18",
+      "name": "STROKE_GAP",
+      "symbol": "var_stroke_gap"
+    },
+    {
+      "id": "19",
+      "name": "TURN_ARM",
+      "symbol": "var_turn_arm"
+    },
+    {
+      "id": "20",
+      "name": "TURN_BOOST",
+      "symbol": "var_turn_boost"
+    },
+    {
+      "id": "21",
+      "name": "FINISHED",
+      "symbol": "var_finished"
+    },
+    {
+      "id": "22",
+      "name": "TMP",
+      "symbol": "var_tmp"
+    },
+    {
+      "id": "23",
+      "name": "TMP2",
+      "symbol": "var_tmp2"
+    },
+    {
+      "id": "24",
+      "name": "HUD_THREAD",
+      "symbol": "var_hud_thread"
+    },
+    {
+      "id": "25",
+      "name": "BOOST",
+      "symbol": "var_boost"
+    },
+    {
+      "id": "26",
+      "name": "COST",
+      "symbol": "var_cost"
+    },
+    {
+      "id": "27",
+      "name": "NEW_BEST",
+      "symbol": "var_new_best"
+    },
+    {
+      "id": "28",
+      "name": "ANIM_THREAD",
+      "symbol": "var_anim_thread"
+    },
+    {
+      "id": "29",
+      "name": "TURN_HINT",
+      "symbol": "var_turn_hint"
+    },
+    {
+      "id": "30",
+      "name": "D_YOU",
+      "symbol": "var_d_you"
+    },
+    {
+      "id": "31",
+      "name": "D_AKI",
+      "symbol": "var_d_aki"
+    },
+    {
+      "id": "32",
+      "name": "D_LEO",
+      "symbol": "var_d_leo"
+    },
+    {
+      "id": "33",
+      "name": "D_ZOE",
+      "symbol": "var_d_zoe"
+    },
+    {
+      "id": "34",
+      "name": "V_YOU",
+      "symbol": "var_v_you"
+    },
+    {
+      "id": "35",
+      "name": "V_AKI",
+      "symbol": "var_v_aki"
+    },
+    {
+      "id": "36",
+      "name": "V_LEO",
+      "symbol": "var_v_leo"
+    },
+    {
+      "id": "37",
+      "name": "V_ZOE",
+      "symbol": "var_v_zoe"
+    },
+    {
+      "id": "38",
+      "name": "ST_YOU",
+      "symbol": "var_st_you"
+    },
+    {
+      "id": "39",
+      "name": "ST_AKI",
+      "symbol": "var_st_aki"
+    },
+    {
+      "id": "40",
+      "name": "ST_LEO",
+      "symbol": "var_st_leo"
+    },
+    {
+      "id": "41",
+      "name": "ST_ZOE",
+      "symbol": "var_st_zoe"
+    },
+    {
+      "id": "42",
+      "name": "TT_YOU",
+      "symbol": "var_tt_you"
+    },
+    {
+      "id": "43",
+      "name": "TT_AKI",
+      "symbol": "var_tt_aki"
+    },
+    {
+      "id": "44",
+      "name": "TT_LEO",
+      "symbol": "var_tt_leo"
+    },
+    {
+      "id": "45",
+      "name": "TT_ZOE",
+      "symbol": "var_tt_zoe"
+    },
+    {
+      "id": "46",
+      "name": "WOB_YOU",
+      "symbol": "var_wob_you"
+    },
+    {
+      "id": "47",
+      "name": "WOB_AKI",
+      "symbol": "var_wob_aki"
+    },
+    {
+      "id": "48",
+      "name": "WOB_LEO",
+      "symbol": "var_wob_leo"
+    },
+    {
+      "id": "49",
+      "name": "WOB_ZOE",
+      "symbol": "var_wob_zoe"
+    },
+    {
+      "id": "54",
+      "name": "METERS",
+      "symbol": "var_meters"
+    },
+    {
+      "id": "55",
+      "name": "LAP",
+      "symbol": "var_lap"
+    },
+    {
+      "id": "56",
+      "name": "LIVE_PLACE",
+      "symbol": "var_live_place"
+    },
+    {
+      "id": "57",
+      "name": "SECS",
+      "symbol": "var_secs"
+    },
+    {
+      "id": "58",
+      "name": "DECS",
+      "symbol": "var_decs"
+    },
+    {
+      "id": "59",
+      "name": "TENTHS",
+      "symbol": "var_tenths"
+    },
+    {
+      "id": "60",
+      "name": "BEST_SECS",
+      "symbol": "var_best_secs"
+    },
+    {
+      "id": "61",
+      "name": "BEST_DECS",
+      "symbol": "var_best_decs"
+    },
+    {
+      "id": "62",
+      "name": "TMP3",
+      "symbol": "var_tmp3"
+    },
+    {
+      "id": "63",
+      "name": "PODIUM_X",
+      "symbol": "var_podium_x"
+    },
+    {
+      "id": "64",
+      "name": "PODIUM_Y",
+      "symbol": "var_podium_y"
+    },
+    {
+      "id": "70",
+      "name": "TX_A",
+      "symbol": "var_tx_a"
+    },
+    {
+      "id": "71",
+      "name": "TX_B",
+      "symbol": "var_tx_b"
+    },
+    {
+      "id": "72",
+      "name": "TX_C",
+      "symbol": "var_tx_c"
+    },
+    {
+      "id": "73",
+      "name": "TITLE_TICK",
+      "symbol": "var_title_tick"
+    },
+    {
+      "id": "74",
+      "name": "BLINK",
+      "symbol": "var_blink"
+    },
+    {
+      "id": "75",
+      "name": "LAST_YOU",
+      "symbol": "var_last_you"
+    },
+    {
+      "id": "76",
+      "name": "LAST_AKI",
+      "symbol": "var_last_aki"
+    },
+    {
+      "id": "77",
+      "name": "LAST_LEO",
+      "symbol": "var_last_leo"
+    },
+    {
+      "id": "78",
+      "name": "LAST_ZOE",
+      "symbol": "var_last_zoe"
+    },
+    {
+      "id": "79",
+      "name": "PT_THREAD",
+      "symbol": "var_pt_thread"
+    },
+    {
+      "id": "80",
+      "name": "AT1_THREAD",
+      "symbol": "var_at1_thread"
+    },
+    {
+      "id": "81",
+      "name": "AT2_THREAD",
+      "symbol": "var_at2_thread"
+    },
+    {
+      "id": "82",
+      "name": "AT3_THREAD",
+      "symbol": "var_at3_thread"
+    },
+    {
+      "id": "83",
+      "name": "CT_NOW",
+      "symbol": "var_ct_now"
+    }
+  ],
+  "constants": []
+}

@@ -1,0 +1,590 @@
+{
+  "_resourceType": "sprite",
+  "id": "9c8cad1d-32b6-5240-b57e-a1b86a156a73",
+  "name": "Swimmer Zoe",
+  "symbol": "sprite_swimmer_zoe",
+  "states": [
+    {
+      "id": "673275d0-f600-5620-a763-ee0f3876ddda",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "3e698a39-cb6a-5ffd-b8fa-e596e1d0e52e",
+          "frames": [
+            {
+              "id": "74276167-b89e-5257-a0d2-631d50c6e05b",
+              "tiles": [
+                {
+                  "id": "0b4066dd-c283-53a7-bcb7-2433afcd52c3",
+                  "x": -8,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "d522249e-b65b-54b1-968b-b0e8039c779f",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "1bb2d31c-624a-57c9-8149-0543ffb94413",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "4060e5b2-612c-55d3-acc4-efe643674fe5",
+                  "x": 16,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "a0deb9a3-216e-5760-9184-1abd9f047bcb",
+              "tiles": [
+                {
+                  "id": "4e8a54f3-52fb-53c1-bef1-367f25b000ff",
+                  "x": -8,
+                  "y": 0,
+                  "sliceX": 32,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "cedfa843-5261-565c-bebf-ca3b720d6874",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 40,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "01ba24e2-57d1-5953-a166-7deae3c42ffb",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 48,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "70856113-d3b0-51e6-a33f-adf4dfac94f8",
+                  "x": 16,
+                  "y": 0,
+                  "sliceX": 56,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "932f794f-c1a5-55a9-b037-c5a251951364",
+              "tiles": [
+                {
+                  "id": "c9d97eff-3f78-5b8b-b779-133667cd4d59",
+                  "x": -8,
+                  "y": 0,
+                  "sliceX": 64,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "c3929399-6f40-5891-b7cc-494e5c6cedda",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 72,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "8062ca95-9a93-5202-959d-0837407d9c6a",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 80,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "605a347e-2c75-5385-87e1-78bf03bcd9b8",
+                  "x": 16,
+                  "y": 0,
+                  "sliceX": 88,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "0660eaed-0e7e-5535-b595-6e989be94368",
+              "tiles": [
+                {
+                  "id": "c6432ded-6b31-56ee-b3df-6f6812bd589d",
+                  "x": -8,
+                  "y": 0,
+                  "sliceX": 96,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "29ebacdc-3de4-5289-8763-f033b592683d",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 104,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "ddb646a0-d3b7-5134-9663-0477e3fb2394",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 112,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "7a4ed0d6-93e9-5bf8-8616-71891fd499f8",
+              "tiles": [
+                {
+                  "id": "7e785aae-fb93-5a4f-9e98-bb824a801718",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 136,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "29cc362f-3ccb-553c-914d-41eda1327b7a",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 144,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "30108619-7cdc-59a5-abfc-69ed96ebb8fe",
+              "tiles": [
+                {
+                  "id": "fab3b340-c5d4-5c70-89d7-22ca35cb31ef",
+                  "x": -8,
+                  "y": 0,
+                  "sliceX": 160,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "817af15a-4ed6-5fec-a7f1-5bb16231b964",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 168,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "635d58d3-a6ae-5ac8-a4a8-fc97eec2dcec",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 176,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "0d754fef-abae-5bc8-b0b0-b745d46399b7",
+                  "x": 16,
+                  "y": 0,
+                  "sliceX": 184,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "d78314e0-ca0a-5daa-ab81-00c5f1a32359",
+              "tiles": [
+                {
+                  "id": "42b00eb1-57cc-5408-a851-a455202f5800",
+                  "x": -8,
+                  "y": 0,
+                  "sliceX": 192,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "f8fee32c-f904-570c-af83-78697cb1d9e1",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 200,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "fca66438-74f1-5a5c-a5cb-804319dce5fd",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 208,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "5fd6c858-558a-53cb-af94-41f5092e8b8d",
+                  "x": 16,
+                  "y": 0,
+                  "sliceX": 216,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "162936d5-3c46-58da-84cf-17f60d1b4360",
+              "tiles": [
+                {
+                  "id": "ddc76056-a3ff-53e6-b246-b468741d0e3e",
+                  "x": -8,
+                  "y": 0,
+                  "sliceX": 224,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "666d9047-dd36-51f0-bf8a-7d1238a2e789",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 232,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "a63e8406-3330-5692-ac08-d68d0b202acb",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 240,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "ca7f1b91-14b3-5256-abf8-0d6bde9eb4a0",
+                  "x": 16,
+                  "y": 0,
+                  "sliceX": 248,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "3662a2b2-4f2d-5532-9a4d-80ed2bd0c81d",
+              "tiles": [
+                {
+                  "id": "e3204bf2-dc44-59ba-b181-b8ef9904fa00",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 264,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "61fd18f4-a2b5-565c-bb13-7494adec735b",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 272,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "fe5f31d6-1504-5ce0-941c-b09298245986",
+                  "x": 16,
+                  "y": 0,
+                  "sliceX": 280,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "768e87be-4711-5d56-a461-f205be2991e4",
+              "tiles": [
+                {
+                  "id": "d61cc084-956c-531d-99e7-2c8737d3f101",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 296,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "5432771c-0615-5314-b83a-f8e9ea210663",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 304,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 4,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "46af1310-96c1-5c92-ab21-c594a0bab536",
+          "frames": [
+            {
+              "id": "73cef7c2-59c3-5a17-bfe9-00452d4f7854",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1fc2eaf8-bccf-5d11-a391-a8c0bcd31ee1",
+          "frames": [
+            {
+              "id": "190bb68d-a190-5d71-9f93-d80da4f8e681",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1ff375be-42fd-5768-8ade-55c8810e48b3",
+          "frames": [
+            {
+              "id": "86c406f2-5c92-58ca-a8d1-adb553a0b8f9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e8f34c3b-7ad4-5eeb-b02e-27430ff9cf97",
+          "frames": [
+            {
+              "id": "20ce2012-cfc3-5caa-9461-f2cbf46a8990",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3fd013c6-672b-5c1d-a5c2-64f78c69a8a4",
+          "frames": [
+            {
+              "id": "adcc7e0a-f084-53f7-811c-cc3f8acd7181",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "037920e4-5d08-51bc-a5a0-0818351dad28",
+          "frames": [
+            {
+              "id": "d9415087-bcc2-5943-be06-aaed6fa47f48",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "399bde98-dd10-5ab4-974b-85728170e7fe",
+          "frames": [
+            {
+              "id": "7e7477bc-95c2-5b3d-b106-20a43a622ca6",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 17,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 16,
+  "boundsX": -8,
+  "boundsY": -8,
+  "boundsWidth": 32,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "swimmer_4.png",
+  "width": 320,
+  "height": 16,
+  "checksum": "7ba50568acb31402e650b0dcee33d90f5b17243d"
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "title": "Olympic Swim",
+  "tagline": "Find your stroke rhythm and win the 100 m freestyle.",
+  "description": "Race three rivals over two lengths of a pool. Alternate A and B in rhythm, nail the dive start and the wall turn, and touch first to take the top step of the podium.",
+  "about": "",
+  "genres": [
+    "Sports",
+    "Arcade"
+  ],
+  "tags": [],
+  "controls": {
+    "A": "stroke / dive start / turn boost",
+    "B": "stroke (alternate with A)",
+    "Start": "pause or resume"
+  },
+  "cover": "cover.png",
+  "createdAt": 1797651359,
+  "license": "MIT",
+  "id": "5a9dd4c8a66848a3a8c4d26903922041",
+  "gameVersion": "0.0.1",
+  "rom": "build/game.gbc",
+  "kind": "gbstudio",
+  "format": 1,
+  "romSha256": "5da617f210979f7ff752dba2a3280be91f8eda1797bd454d898a137a3ed57557",
+  "builtWith": {
+    "engine": "0.0.23-07c31fdff99e",
+    "verified": true,
+    "gbStudio": "4.3.2",
+    "gbStudioCommit": "ccb891b2670134ba8237416772eea4ed09d34e1e",
+    "repeatable": true
+  },
+  "updatedAt": 1797655167,
+  "coverSha256": "96c7d1d53641dde115c33d5f37a0d5befcfb07821c45aa44d34d4a3c1fa2e681",
+  "coverForBuild": "5da617f210979f7ff752dba2a3280be91f8eda1797bd454d898a137a3ed57557",
+  "author": "ThePickle31",
+  "sourceAvailable": true,
+  "romAvailable": true
+}

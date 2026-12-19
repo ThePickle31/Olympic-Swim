@@ -1,0 +1,182 @@
+{
+  "_resourceType": "scene",
+  "id": "12f07015-0a42-504a-8d39-3f689e13ad3a",
+  "_index": 0,
+  "type": "ADVENTURE",
+  "name": "Title",
+  "symbol": "scene_start",
+  "x": 0,
+  "y": 0,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "bace1940-2598-5d84-a721-952022405c44",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "",
+    "302b6f03-4a63-5792-bcc1-5a92c739d783",
+    "1e2b9ae7-4eae-5057-ac16-ce470a0c5894",
+    "07b7280c-1ec7-5cd7-8c95-934658e7ab7a",
+    "a274ddec-38c1-5c32-93ec-291dc8d4cb0e"
+  ],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "player"
+      },
+      "id": "97b8d56b-71fa-5064-8ef2-b6f209dfd7b5"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "42dfcf61-90ab-543e-9f8f-42adfde3361f"
+      },
+      "id": "cc383c16-bc69-5d99-81fc-9404f6fadabc"
+    },
+    {
+      "command": "EVENT_OVERLAY_SHOW",
+      "args": {
+        "color": "white",
+        "x": 0,
+        "y": 17
+      },
+      "id": "39addee9-f17a-512e-9e26-9ff22a38d7ad"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "                    ",
+        "x": 0,
+        "y": 0,
+        "location": "overlay"
+      },
+      "id": "584519a1-966d-510a-8185-93d9b7ad00c9"
+    },
+    {
+      "command": "EVENT_FADE_IN",
+      "args": {
+        "speed": "2"
+      },
+      "id": "bfce8dad-5aa7-5d8e-832d-51d8554deab4"
+    },
+    {
+      "command": "EVENT_THREAD_START",
+      "args": {
+        "variable": "74"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_LOOP",
+            "args": {},
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "    PRESS START     ",
+                    "x": 0,
+                    "y": 0,
+                    "location": "overlay"
+                  },
+                  "id": "b0ff3d50-019a-5c50-a759-fbf1c9829d6f"
+                },
+                {
+                  "command": "EVENT_WAIT",
+                  "args": {
+                    "frames": {
+                      "type": "number",
+                      "value": 30
+                    },
+                    "units": "frames"
+                  },
+                  "id": "f265ab1b-3eca-5464-aaea-60c13e241fcb"
+                },
+                {
+                  "command": "EVENT_TEXT_DRAW",
+                  "args": {
+                    "text": "                    ",
+                    "x": 0,
+                    "y": 0,
+                    "location": "overlay"
+                  },
+                  "id": "b1614543-77d8-54bc-8e8e-4e6f9570fbdf"
+                },
+                {
+                  "command": "EVENT_WAIT",
+                  "args": {
+                    "frames": {
+                      "type": "number",
+                      "value": 18
+                    },
+                    "units": "frames"
+                  },
+                  "id": "1fe98931-c0d7-5c3c-aab6-1c8f28f59515"
+                }
+              ]
+            },
+            "id": "d7dc9174-729c-5a5d-951a-3f54a352e4df"
+          }
+        ]
+      },
+      "id": "cc0fcd3d-f1a1-548d-ada4-7cea0eaefcaa"
+    },
+    {
+      "command": "EVENT_AWAIT_INPUT",
+      "args": {
+        "input": [
+          "start",
+          "a"
+        ]
+      },
+      "id": "7271dcbc-ab19-5057-8018-c0ff9fcbc61d"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "beep",
+        "priority": "medium",
+        "pitch": 8,
+        "duration": 0.15,
+        "wait": false
+      },
+      "id": "a2a3e046-2801-5930-b0a4-ff655bd87a30"
+    },
+    {
+      "command": "EVENT_MUSIC_STOP",
+      "args": {},
+      "id": "bbe0cec5-1d11-513d-a35f-71462862e050"
+    },
+    {
+      "command": "EVENT_FADE_OUT",
+      "args": {
+        "speed": "2"
+      },
+      "id": "b99d36d5-318c-54bd-8ea0-a52a4d4d7461"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "a57daf02-c9a3-5407-8fbf-e064b0a6e472",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "64acf60b-86c0-5d9b-b438-164480464462"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "0f51+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f2+0012+0f15+"
+}

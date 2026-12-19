@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "488395a1-6471-5fe4-a47b-4d915e9c357c",
+  "name": "Podium You",
+  "symbol": "sprite_podium_you",
+  "states": [
+    {
+      "id": "fded604f-b55c-5faf-b50e-f6fd2798759f",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "161c1e02-6e7f-5856-bb66-a1c94921817f",
+          "frames": [
+            {
+              "id": "7d2ccf4f-22ec-5192-a47b-03604913af63",
+              "tiles": [
+                {
+                  "id": "a1a11cfd-d5d5-5936-8923-0e76e7c53e3a",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "b99e356a-8133-5587-bfd7-dc4a24cf535a",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 1,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3252b54f-3a38-5761-a2bb-f3b6d1bd0112",
+          "frames": [
+            {
+              "id": "0ba7e402-2d4d-59fc-896d-1d6830a60365",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4f9569b3-65f2-5f52-af5d-979570d29f82",
+          "frames": [
+            {
+              "id": "da32148b-96e7-5c8b-992d-e9bcfb304fab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9c852f25-8892-5354-8e15-170d9294d806",
+          "frames": [
+            {
+              "id": "a44888f3-985d-51b5-b2ea-64712ed0b715",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "48149f25-3f62-5b9c-a936-12c9ec8c0db4",
+          "frames": [
+            {
+              "id": "64be18d4-a675-5ba5-be86-15dcfb231803",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c0fb5c87-fb33-5259-8ac5-7a2127eb20d5",
+          "frames": [
+            {
+              "id": "c11a18ab-9cc9-5801-9e89-1eba1490b7df",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "85a7adf5-4d9f-53f2-8d76-57d126fca533",
+          "frames": [
+            {
+              "id": "5e7ae3d0-1b47-5535-b635-2b3d9619e706",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "115eeb5b-d1da-53cb-b3bf-17b9e3f391f5",
+          "frames": [
+            {
+              "id": "5f7638be-a1a6-5842-977b-33a21d5574b1",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 1,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "podium_1.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "0ebb981bce23c82e39e2a12e7e9a686b952aeeb7"
+}

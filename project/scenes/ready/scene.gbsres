@@ -1,0 +1,234 @@
+{
+  "_resourceType": "scene",
+  "id": "a57daf02-c9a3-5407-8fbf-e064b0a6e472",
+  "_index": 1,
+  "type": "ADVENTURE",
+  "name": "Ready",
+  "symbol": "scene_ready",
+  "x": 200,
+  "y": 0,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "96918e9c-e6b1-582b-a2ef-296ea2e20d3a",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    "",
+    "302b6f03-4a63-5792-bcc1-5a92c739d783",
+    "1e2b9ae7-4eae-5057-ac16-ce470a0c5894",
+    "07b7280c-1ec7-5cd7-8c95-934658e7ab7a",
+    "a274ddec-38c1-5c32-93ec-291dc8d4cb0e"
+  ],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "player"
+      },
+      "id": "9a6d57b5-f833-5eda-9376-530300aff86c"
+    },
+    {
+      "command": "EVENT_OVERLAY_SHOW",
+      "args": {
+        "color": "white",
+        "x": 0,
+        "y": 16
+      },
+      "id": "56a4642a-2bfe-5a4a-878f-21f4306a322e"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "  YOU SWIM LANE 3   ",
+        "x": 0,
+        "y": 0,
+        "location": "overlay"
+      },
+      "id": "c82ec47e-6403-5ffc-bcfb-169c0b15becf"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "  PRESS A TO START  ",
+        "x": 0,
+        "y": 1,
+        "location": "overlay"
+      },
+      "id": "3942692d-13ec-502c-91be-c1f017b801e2"
+    },
+    {
+      "command": "EVENT_FADE_IN",
+      "args": {
+        "speed": "2"
+      },
+      "id": "af2e79ff-693d-59a4-a7ef-58b192f3c3bf"
+    },
+    {
+      "command": "EVENT_AWAIT_INPUT",
+      "args": {
+        "input": [
+          "a"
+        ]
+      },
+      "id": "b1b87da2-db7a-5c9f-8e80-dc5b16a4d3c2"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "beep",
+        "priority": "medium",
+        "pitch": 4,
+        "duration": 0.15,
+        "wait": false
+      },
+      "id": "b3445c1f-910e-58a3-84d2-9d70f4320369"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "  RACE STARTS IN 3  ",
+        "x": 0,
+        "y": 1,
+        "location": "overlay"
+      },
+      "id": "dae3fce3-bee5-5049-ba3b-1754ce896fac"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "frames": {
+          "type": "number",
+          "value": 40
+        },
+        "units": "frames"
+      },
+      "id": "3c8782e8-0342-52a8-a612-93b399cf2bb6"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "beep",
+        "priority": "medium",
+        "pitch": 4,
+        "duration": 0.15,
+        "wait": false
+      },
+      "id": "7051a1f7-ef06-596c-b7bf-98be93e1c570"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "  RACE STARTS IN 2  ",
+        "x": 0,
+        "y": 1,
+        "location": "overlay"
+      },
+      "id": "c9b7b249-7cf3-5e15-b2cf-f4cce1e3a3ca"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "frames": {
+          "type": "number",
+          "value": 40
+        },
+        "units": "frames"
+      },
+      "id": "f0838985-586a-5135-bd83-4c39074008ca"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "beep",
+        "priority": "medium",
+        "pitch": 4,
+        "duration": 0.15,
+        "wait": false
+      },
+      "id": "c65f2564-f0fc-5d42-88c1-0642323baa80"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "  RACE STARTS IN 1  ",
+        "x": 0,
+        "y": 1,
+        "location": "overlay"
+      },
+      "id": "b41076d9-4597-52df-8deb-9372b9d4c1b9"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "frames": {
+          "type": "number",
+          "value": 40
+        },
+        "units": "frames"
+      },
+      "id": "a70f8ada-236a-51fc-b661-f5259e74b6f3"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "beep",
+        "priority": "medium",
+        "pitch": 6,
+        "duration": 0.25,
+        "wait": false
+      },
+      "id": "939757d0-72b3-5919-835e-185969f95b1e"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "   TO THE BLOCKS!   ",
+        "x": 0,
+        "y": 1,
+        "location": "overlay"
+      },
+      "id": "41177716-52c7-5993-9866-17e2a58747a8"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "frames": {
+          "type": "number",
+          "value": 25
+        },
+        "units": "frames"
+      },
+      "id": "1b56b011-70e4-5b21-ad7e-5d5e02f602c9"
+    },
+    {
+      "command": "EVENT_FADE_OUT",
+      "args": {
+        "speed": "2"
+      },
+      "id": "afc62bb7-507e-5e0b-94ab-e7fe8666cb8d"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "e79e5871-c289-5a1e-9403-a1382aff43aa",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "5dd52904-e074-54a7-bf1a-9a33b20ff67b"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": ""
+}

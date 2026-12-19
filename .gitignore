@@ -1,0 +1,10 @@
+# made by hermretro from game.json; edits here are replaced
+/.hermretro/
+/build/*
+!/build/game.gbc
+/captures/
+/save-states/
+/artifacts/
+/node_modules/
+/docs/
+/scratch/

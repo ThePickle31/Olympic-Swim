@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "96918e9c-e6b1-582b-a2ef-296ea2e20d3a",
+  "name": "Ready",
+  "symbol": "bg_ready",
+  "tileColors": "",
+  "filename": "ready.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

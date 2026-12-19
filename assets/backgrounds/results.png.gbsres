@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "151043ae-1346-55cb-8f9b-82149625eb19",
+  "name": "Results",
+  "symbol": "bg_results",
+  "tileColors": "",
+  "filename": "results.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}
